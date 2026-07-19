@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S. Charan Kumar Reddy | Portfolio</title>
+    <meta name="description" content="Professional portfolio of S. Charan Kumar Reddy - Computer Science Engineering graduate, Full-Stack Developer, and Android Developer.">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 3D Canvas Starfield Background -->
+    <canvas id="starfield"></canvas>
+
+    <!-- Scroll Indicator Bar -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Charan<span>.Reddy</span></a>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#profiles">Profiles</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle mobile navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h4>Welcome to my space</h4>
+                    <h1>Hi, I'm <br><span class="typing-text">S. Charan Kumar Reddy</span></h1>
+                    <p class="subtitle">Computer Science Engineer</p>
+                    <p>A well-organized, creative, and goal-oriented Computer Science Engineering graduate. Passionate about exploring new avenues in software development, cloud computing, and building responsive, high-performance web and mobile applications.</p>
+                    <div class="btn-group">
+                        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                        <a href="#" class="btn btn-secondary" id="print-resume"><i class="fas fa-download"></i> Get Resume / Print</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="mailto:Settipallicharan6@gmail.com" class="social-icon" target="_blank" title="Email me"><i class="fas fa-envelope"></i></a>
+                        <a href="https://github.com/charan794" class="social-icon" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/settipallicharan" class="social-icon" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.hackerrank.com/profile/settipallichara1" class="social-icon" target="_blank" title="HackerRank"><i class="fab fa-hackerrank"></i></a>
+                        <a href="tel:8341830318" class="social-icon" title="Call me"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="avatar-frame">
+                        <img src="assets/profile.jpg" alt="S. Charan Kumar Reddy Portrait Photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div>
+                        <h3>Professional Summary</h3>
+                        <p style="margin-bottom: 20px;">I possess excellent communication, problem-solving, and leadership skills with a strong flair to explore suitable avenues in Computer Science Engineering. I am committed to developing advanced software projects with efficiency, code quality, and exceptional UI/UX design.</p>
+                        <p style="margin-bottom: 25px;">Outside of engineering, I enjoy reading, writing, gaming, and painting. These hobbies allow me to maintain a creative outlook and bring artistic details to the frontends I build.</p>
+                        
+                        <h3>Interpersonal Skills</h3>
+                        <div class="skills-list" style="margin-top: 15px;">
+                            <span class="skill-tag"><i class="fas fa-users text-primary"></i> Team Leadership</span>
+                            <span class="skill-tag"><i class="fas fa-tasks text-primary"></i> Management & Coordination</span>
+                            <span class="skill-tag"><i class="fas fa-brain text-primary"></i> Decision Making & Analytical Skills</span>
+                            <span class="skill-tag"><i class="fas fa-comments text-primary"></i> Speaking & Writing</span>
+                        </div>
+                    </div>
+                    <div class="about-details-card">
+                        <h3>Personal Profile</h3>
+                        <div class="details-list">
+                            <div class="detail-item">
+                                <span class="detail-label">Email</span>
+                                <span class="detail-value"><a href="mailto:Settipallicharan6@gmail.com">Settipallicharan6@gmail.com</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Phone</span>
+                                <span class="detail-value"><a href="tel:8341830318">8341830318</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-value">Chittoor, Andhra Pradesh, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Languages</span>
+                                <span class="detail-value">English, Telugu, Hindi</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">D.O.B</span>
+                                <span class="detail-value">June 3, 2005</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Degree</span>
+                                <span class="detail-value">B.Tech in CSE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Technical Competencies</h2>
+                <div class="skills-grid">
+                    <div class="skills-category">
+                        <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="fab fa-js text-primary"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="fab fa-html5 text-primary"></i> HTML & CSS</span>
+                            <span class="skill-tag"><i class="fab fa-python text-primary"></i> Python</span>
+                            <span class="skill-tag"><i class="fab fa-java text-primary"></i> Core Java</span>
+                            <span class="skill-tag">C / C++</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3><i class="fas fa-database"></i> Databases</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="fas fa-fire text-secondary"></i> Firebase</span>
+                            <span class="skill-tag"><i class="fas fa-server text-secondary"></i> SQLite</span>
+                            <span class="skill-tag"><i class="fas fa-database text-secondary"></i> MySQL</span>
+                            <span class="skill-tag">MS Access</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3><i class="fas fa-laptop-code"></i> Platforms & OS</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag"><i class="fab fa-windows text-accent"></i> Windows</span>
+                            <span class="skill-tag"><i class="fab fa-linux text-accent"></i> Linux</span>
+                            <span class="skill-tag"><i class="fab fa-apple text-accent"></i> Mac OS</span>
+                            <span class="skill-tag"><i class="fab fa-android text-accent"></i> Android Studio</span>
+                        </div>
+                    </div>
+                    <div class="skills-category">
+                        <h3><i class="fas fa-layer-group"></i> Areas of Interest</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Software Engineering</span>
+                            <span class="skill-tag">Cloud Computing</span>
+                            <span class="skill-tag">Operating Systems</span>
+                            <span class="skill-tag">UI/UX Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Education History</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Bachelors of Technology in Computer Science Engineering</h3>
+                                <span class="timeline-duration">2020 - 2024</span>
+                            </div>
+                            <h4>Madanapalle Institute of Technology & Science</h4>
+                            <p>Kadiri Road, Andhra Pradesh, India</p>
+                            <div class="timeline-score">Score: 7.1 CGPA</div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Intermediate Board of Education</h3>
+                                <span class="timeline-duration">2021 - 2023</span>
+                            </div>
+                            <h4>Sree Vivekananda Junior College</h4>
+                            <p>Chittoor, Andhra Pradesh, India</p>
+                            <div class="timeline-score">Percentage: 76.2%</div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Matriculation (10th Standard)</h3>
+                                <span class="timeline-duration">2020 - 2021</span>
+                            </div>
+                            <h4>VSN Siddhartha High School</h4>
+                            <p>Piler, Chittoor, Andhra Pradesh, India</p>
+                            <div class="timeline-score">Percentage: 100%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Apps</button>
+                    <button class="filter-btn" data-filter="android">Android</button>
+                    <button class="filter-btn" data-filter="desktop">Desktop & Java</button>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1: Food Ordering -->
+                    <div class="project-card-container project-card" data-category="web" data-project="food-ordering">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="project-header">
+                                    <div class="project-icon-wrapper">
+                                        <i class="fas fa-utensils"></i>
+                                    </div>
+                                </div>
+                                <div class="project-body">
+                                    <h3>Food Ordering Landing Page</h3>
+                                    <div class="project-meta">
+                                        <span><i class="far fa-clock"></i> 1 Month</span>
+                                        <span><i class="fas fa-users"></i> Team Size: 1</span>
+                                    </div>
+                                    <p class="project-desc">A highly responsive web application featuring a stunning menu display, interactive restaurant listings, and an elegant layout with navigation and call-to-actions.</p>
+                                    <div class="project-tags">
+                                        <span class="project-tag">HTML5</span>
+                                        <span class="project-tag">CSS3</span>
+                                        <span class="project-tag">JavaScript</span>
+                                    </div>
+                                    <div class="flip-hint"><i class="fas fa-redo"></i> Hover to Flip / Details</div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h3>Food Ordering Landing Page</h3>
+                                <p class="project-desc-full">A premium interactive landing page for food reservation services. Implements dynamic restaurant filters, responsive overlays, and full scroll reveal integrations.</p>
+                                <div class="project-footer">
+                                    <a href="#" class="project-link">View Detailed Specs <i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/charan794" target="_blank" class="project-github-link"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: News Wiki -->
+                    <div class="project-card-container project-card" data-category="android" data-project="news-wiki">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="project-header">
+                                    <div class="project-icon-wrapper">
+                                        <i class="fas fa-newspaper"></i>
+                                    </div>
+                                </div>
+                                <div class="project-body">
+                                    <h3>News Wiki App</h3>
+                                    <div class="project-meta">
+                                        <span><i class="far fa-clock"></i> 45 Days</span>
+                                        <span><i class="fas fa-user"></i> Individual</span>
+                                    </div>
+                                    <p class="project-desc">An Android application that displays real-time global news articles. Implements JSON processing, live API requests, and an integrated search system.</p>
+                                    <div class="project-tags">
+                                        <span class="project-tag">Java</span>
+                                        <span class="project-tag">XML</span>
+                                        <span class="project-tag">Android SDK</span>
+                                    </div>
+                                    <div class="flip-hint"><i class="fas fa-redo"></i> Hover to Flip / Details</div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h3>News Wiki App</h3>
+                                <p class="project-desc-full">A native mobile news portal utilizing Android Studio. Queries live REST endpoints to fetch global articles asynchronously and parses contents with high-efficiency JSON decoders.</p>
+                                <div class="project-footer">
+                                    <a href="#" class="project-link">View Detailed Specs <i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/charan794" target="_blank" class="project-github-link"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Stadium Booking System -->
+                    <div class="project-card-container project-card" data-category="web desktop" data-project="stadium-booking">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="project-header">
+                                    <div class="project-icon-wrapper">
+                                        <i class="fas fa-ticket-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="project-body">
+                                    <h3>Stadium Seat & Food Booking</h3>
+                                    <div class="project-meta">
+                                        <span><i class="far fa-clock"></i> 2 Months</span>
+                                        <span><i class="fas fa-users"></i> Team Size: 2</span>
+                                    </div>
+                                    <p class="project-desc">A dual-implementation booking system featuring a modern React web application and a legacy NetBeans Java Swing desktop application connected to PostgreSQL.</p>
+                                    <div class="project-tags">
+                                        <span class="project-tag">React</span>
+                                        <span class="project-tag">Node.js</span>
+                                        <span class="project-tag">Java Swing</span>
+                                    </div>
+                                    <div class="flip-hint"><i class="fas fa-redo"></i> Hover to Flip / Details</div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h3>Stadium Seat & Food Booking</h3>
+                                <p class="project-desc-full">An administrative desktop portal paired with a customer web checkout wizard. Supports match scheduling, custom ticket generation, interactive seating grids, and food inventory management.</p>
+                                <div class="project-footer">
+                                    <a href="#" class="project-link">View Detailed Specs <i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/charan794/Stadium-booking-Website" target="_blank" class="project-github-link"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: SkyCharan Tournament System -->
+                    <div class="project-card-container project-card" data-category="web" data-project="cricket-tournament">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="project-header">
+                                    <div class="project-icon-wrapper">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                </div>
+                                <div class="project-body">
+                                    <h3>SkyCharan Tournament Manager</h3>
+                                    <div class="project-meta">
+                                        <span><i class="far fa-clock"></i> 1 Month</span>
+                                        <span><i class="fas fa-user"></i> Individual</span>
+                                    </div>
+                                    <p class="project-desc">A full-stack cricket tournament management app built with Django and SQLite. Computes standings automatically and uses Fetch API for real-time score updates.</p>
+                                    <div class="project-tags">
+                                        <span class="project-tag">Django</span>
+                                        <span class="project-tag">Python</span>
+                                        <span class="project-tag">SQLite</span>
+                                    </div>
+                                    <div class="flip-hint"><i class="fas fa-redo"></i> Hover to Flip / Details</div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h3>SkyCharan Tournament Manager</h3>
+                                <p class="project-desc-full">A streamlined Django web portal. Employs transaction-safe scoring rules that instantly calculate match outcomes, updating team rankings and highlights dynamically on save.</p>
+                                <div class="project-footer">
+                                    <a href="#" class="project-link">View Detailed Specs <i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/charan794/Charan-Sky-Cricket-Manager" target="_blank" class="project-github-link"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Bank Management System -->
+                    <div class="project-card-container project-card" data-category="web desktop" data-project="bank-management">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="project-header">
+                                    <div class="project-icon-wrapper">
+                                        <i class="fas fa-university"></i>
+                                    </div>
+                                </div>
+                                <div class="project-body">
+                                    <h3>Bank Management System</h3>
+                                    <div class="project-meta">
+                                        <span><i class="far fa-clock"></i> 1.5 Months</span>
+                                        <span><i class="fas fa-users"></i> Team Size: 2</span>
+                                    </div>
+                                    <p class="project-desc">A secure online banking system developed with Spring Boot (REST API, Spring Security, JWT, Spring Data JPA) and Angular, supporting multi-accounts and transaction tracking.</p>
+                                    <div class="project-tags">
+                                        <span class="project-tag">Spring Boot</span>
+                                        <span class="project-tag">Angular</span>
+                                        <span class="project-tag">PostgreSQL</span>
+                                    </div>
+                                    <div class="flip-hint"><i class="fas fa-redo"></i> Hover to Flip / Details</div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <h3>Bank Management System</h3>
+                                <p class="project-desc-full">A high-fidelity dashboard built with Angular connected to Spring Security backend. Enables user account creations (up to 3 separate accounts), deposits, withdrawals, and bank transfers.</p>
+                                <div class="project-footer">
+                                    <a href="#" class="project-link">View Detailed Specs <i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://github.com/charan794/Bank-of-Settipalli/blob/main/bank-management-system-springboot-main" target="_blank" class="project-github-link"><i class="fab fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications -->
+        <section id="achievements" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <div class="achievements-grid">
+                    <div>
+                        <h3 style="margin-bottom: 25px;"><i class="fas fa-award" style="color: var(--primary-color);"></i> Academic Accomplishments</h3>
+                        <div class="cards-list">
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+                                <div class="achievement-text">
+                                    <h4>Secured 5th Rank at DFESTA</h4>
+                                    <p>Coding competition held at Madanapalle Institute of Technology & Science.</p>
+                                </div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-star"></i></div>
+                                <div class="achievement-text">
+                                    <h4>HackerRank 5-Star Badge</h4>
+                                    <p>Achieved top-tier problem solving badge in Java and general Problem Solving competencies.</p>
+                                </div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-laptop-code"></i></div>
+                                <div class="achievement-text">
+                                    <h4>GMOCKS Coding Challenge</h4>
+                                    <p>Participated in the competitive coding event held at MITS campus.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 style="margin-bottom: 25px;"><i class="fas fa-certificate" style="color: var(--secondary-color);"></i> Professional Certifications</h3>
+                        <div class="cards-list">
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-shield-alt"></i></div>
+                                <div class="achievement-text">
+                                    <h4>AI Fundamentals by Accenture</h4>
+                                    <p>Completed "Acquiring Data (Level 1 – AI Fundamentals of AI ASCEND)".</p>
+                                </div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-cloud"></i></div>
+                                <div class="achievement-text">
+                                    <h4>Big Data Computing - NPTEL</h4>
+                                    <p>National certification program focused on Distributed Computing & Big Data algorithms.</p>
+                                </div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-brain"></i></div>
+                                <div class="achievement-text">
+                                    <h4>Artificial Intelligence - Coursera</h4>
+                                    <p>Completed foundational coursework on Machine Learning models and Artificial Intelligence.</p>
+                                </div>
+                            </div>
+                            <div class="achievement-card">
+                                <div class="achievement-icon"><i class="fas fa-code"></i></div>
+                                <div class="achievement-text">
+                                    <h4>Web Development - Skilllearn</h4>
+                                    <p>Professional certificate validating modern full-stack web application practices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal" style="margin-top: 50px; text-align: center;">
+                    <h3 style="margin-bottom: 20px;"><i class="fas fa-users-cog" style="color: var(--accent-color);"></i> Co-Curricular Highlights</h3>
+                    <div class="skills-list" style="justify-content: center;">
+                        <span class="skill-tag"><i class="fas fa-id-card text-accent"></i> Student Member of ISTE (2024-27)</span>
+                        <span class="skill-tag"><i class="fas fa-baseball-ball text-accent"></i> District Level Cricket Player (Tirupati)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profiles Section -->
+        <section id="profiles" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Coding & Professional Profiles</h2>
+                <div class="profiles-grid">
+                    <!-- LinkedIn Card -->
+                    <div class="profile-card linkedin-card">
+                        <div class="profile-card-header">
+                            <div class="profile-icon-wrapper">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <span class="profile-platform">LinkedIn</span>
+                        </div>
+                        <div class="profile-card-body">
+                            <h3>S. Charan Kumar Reddy</h3>
+                            <p class="profile-username">@settipallicharan</p>
+                            <p class="profile-desc">Connect with me for professional updates, full-stack & mobile development opportunities, and collaboration on advanced software systems.</p>
+                            <ul class="profile-stats">
+                                <li><i class="fas fa-users"></i> Professional Network</li>
+                                <li><i class="fas fa-briefcase"></i> Experience & Education</li>
+                                <li><i class="fas fa-thumbs-up"></i> Technical Endorsements</li>
+                            </ul>
+                        </div>
+                        <div class="profile-card-footer">
+                            <a href="https://www.linkedin.com/in/settipallicharan" target="_blank" class="btn btn-profile">Connect on LinkedIn <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HackerRank Card -->
+                    <div class="profile-card hackerrank-card">
+                        <div class="profile-card-header">
+                            <div class="profile-icon-wrapper">
+                                <i class="fab fa-hackerrank"></i>
+                            </div>
+                            <span class="profile-platform">HackerRank</span>
+                        </div>
+                        <div class="profile-card-body">
+                            <h3>settipallichara1</h3>
+                            <p class="profile-username">@settipallichara1</p>
+                            <p class="profile-desc">Competitive programming profile focusing on problem-solving, algorithmic thinking, and core programming languages like Java and Python.</p>
+                            <ul class="profile-stats">
+                                <li><i class="fas fa-star"></i> 5-Star in Java</li>
+                                <li><i class="fas fa-code"></i> Problem Solving (Gold)</li>
+                                <li><i class="fas fa-award"></i> DFESTA Rank 5 & GMOCKS</li>
+                            </ul>
+                        </div>
+                        <div class="profile-card-footer">
+                            <a href="https://www.hackerrank.com/profile/settipallichara1" target="_blank" class="btn btn-profile">View Code Stats <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- GitHub Card -->
+                    <div class="profile-card github-card">
+                        <div class="profile-card-header">
+                            <div class="profile-icon-wrapper">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <span class="profile-platform">GitHub</span>
+                        </div>
+                        <div class="profile-card-body">
+                            <h3>charan794</h3>
+                            <p class="profile-username">@charan794</p>
+                            <p class="profile-desc">Explore my open-source codebases, including full-stack web applications, Android packages, database schemas, and custom UI components.</p>
+                            <ul class="profile-stats">
+                                <li><i class="fas fa-code-branch"></i> Full-Stack Web Apps</li>
+                                <li><i class="fab fa-android"></i> Android Native Apps</li>
+                                <li><i class="fas fa-history"></i> Ongoing Project Repos</li>
+                            </ul>
+                        </div>
+                        <div class="profile-card-footer">
+                            <a href="https://github.com/charan794" target="_blank" class="btn btn-profile">Explore Repositories <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-detail">
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:Settipallicharan6@gmail.com">Settipallicharan6@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div class="contact-detail">
+                                <h4>Phone Number</h4>
+                                <p><a href="tel:8341830318">8341830318</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-detail">
+                                <h4>Location</h4>
+                                <p>Chittoor, Andhra Pradesh, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="e.g. John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="e.g. john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message" class="form-label">Message</label>
+                                <textarea id="form-message" class="form-input" placeholder="Your message details here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Charan<span>.Reddy</span></div>
+            <div class="social-links" style="margin-bottom: 5px;">
+                <a href="mailto:Settipallicharan6@gmail.com" class="social-icon" target="_blank" title="Email me"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/charan794" class="social-icon" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/settipallicharan" class="social-icon" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.hackerrank.com/profile/settipallichara1" class="social-icon" target="_blank" title="HackerRank"><i class="fab fa-hackerrank"></i></a>
+                <a href="tel:8341830318" class="social-icon" title="Call me"><i class="fas fa-phone"></i></a>
+            </div>
+            <div class="footer-text">
+                &copy; 2026 S. Charan Kumar Reddy. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close-btn" id="modal-close" aria-label="Close details modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body-content" id="modal-body-content">
+                <!-- Dynamically populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor elements -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="cursor-trail" id="cursor-trail"></div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
